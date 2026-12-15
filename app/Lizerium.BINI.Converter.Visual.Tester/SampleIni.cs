@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 14 декабря 2026 06:51:43
- * Version: 1.0.249
+ * Last Updated: 15 декабря 2026 10:21:11
+ * Version: 1.0.250
  */
 
 namespace Lizerium.BINI.Converter.Visual.Tester;
